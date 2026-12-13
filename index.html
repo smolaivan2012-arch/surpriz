@@ -106,8 +106,18 @@ function showWish() {
 }
 
 function showGallery() {
-    document.getElementById("content").textContent =
-        "Здесь скоро появятся самые милые фотографии! 🖼️💗";
+    document.getElementById("content").innerHTML = `
+    <div class="gallery">
+        <img src="04981538-f378-43f4-a522-cf296fb2302b.jpg">
+        <img src="2dba398d-2660-4a9b-a4c5-8993d09635a7.jpg">
+        <img src="45a8cd7b-90a7-42cd-80aa-e020707e10e2.jpg">
+        <img src="480219c1-ffea-4012-95ab-c028fcabf650.jpg">
+        <img src="67d2c37d-573b-43d2-9c71-ffde6055f91b.jpg">
+        <img src="79e7d2da-743e-467f-9602-43805f464173.jpg">
+        <img src="86a7b175-6087-478a-9bbd-d74aec3a0a76.jpg">
+        <img src="cb26e556-0dae-454f-b252-783461aa41bf.jpg">
+    </div>
+`;
 }
 </script>
 
