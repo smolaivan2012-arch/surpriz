@@ -5,6 +5,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Для Яси 💗</title>
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "🎀　♡　🎀　　🎀　♡　🎀　";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    color: #ff83bd;
+    font-size: 45px;
+    line-height: 100px;
+    letter-spacing: 18px;
+    opacity: 0.25;
+    filter: blur(2px);
+    overflow: hidden;
+    word-break: break-all;
 }<style>
 * { box-sizing: border-box; }
 body {
